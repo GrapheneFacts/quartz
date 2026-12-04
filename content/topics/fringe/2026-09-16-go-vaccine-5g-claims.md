@@ -22,3 +22,7 @@ Archive file: [topics/fringe/2026-09-16-go-vaccine-5g-claims.md](https://github.
 ## Recurrence, 1–2 Oct 2026
 
 X posts again paired magnet-on-skin clips with “graphene oxide confirmed,” and named La Quinta Columna / 6G. No new traced vial. Same Fringe label. See [[guides/glossary]] entries Campra report and La Quinta Columna.
+
+## Recurrence, 3–4 Dec 2026
+
+Alex Jones posts with guests Matt Hazen and Caroline Mansfield repeated expanded claims of graphene oxide in shots, food, water, and air, plus self-assembling nanotech for control. No new primary assay or independent verification. Same Fringe label. See glossary entries Campra report and La Quinta Columna.
