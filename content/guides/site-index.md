@@ -33,6 +33,7 @@ Parent: [[guides/index|Guides]]. Terms: [[notice|Notice]]. Sources: [[citations|
 - 14 Nov 2026 names: [[guides/glossary]] (giant elastoresistance, Graphene Innovations Manchester). Note: [[posts/matbg-strain-elastoresistance-2026]].
 - 18 Nov 2026 names, definitions only: [[guides/glossary]] (Hyperion Reactor). No new public note.
 - 3 Dec 2026 names: [[guides/glossary]] (integer doping, strain-induced pseudo-Landau levels, STREAM reactor, Dirac-source X-ray detector). Note: [[posts/integer-doping-graphene-2026]].
+- 13 Dec 2026 names, definitions only: [[guides/glossary]] (S-Transistors, JoFET). No new public note.
 
 ## Posts and weeklies
 
