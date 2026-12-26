@@ -36,10 +36,11 @@ Parent: [[guides/index|Guides]]. Terms: [[notice|Notice]]. Sources: [[citations|
 - 13 Dec 2026 names, definitions only: [[guides/glossary]] (S-Transistors, JoFET). No new public note.
 - 20 Dec 2026 names, definitions only: [[guides/glossary]] (U.S. Graphene Innovation Center). No new public note.
 - 24 Dec 2026 names: [[guides/glossary]] (dual flat-band surface states, metal-assisted SiC delamination, CG-FET). Note: [[posts/rhombohedral-surface-states-sic-transfer-2026]].
+- 26 Dec 2026 names: [[guides/glossary]] (dual flat-band surface states in thick rhombohedral graphene, Christmascene). Note: [[posts/2026-12-26-rhombohedral-surface-states]].
 
 ## Posts and weeklies
 
-- [[posts/holey-graphene-molecular-stencil]] · [[posts/nspp-plasma-water-go]] · [[posts/gsgfet-stroke-csd-2026]] · [[posts/clasping-folds-graphene-films-2026]] · [[posts/quantum-orbital-flexoelectricity-graphene-2026]] · [[posts/matbg-strain-elastoresistance-2026]] · [[posts/integer-doping-graphene-2026]] · [[posts/rhombohedral-surface-states-sic-transfer-2026]] · [[weekly/2026-W38]]
+- [[posts/holey-graphene-molecular-stencil]] · [[posts/nspp-plasma-water-go]] · [[posts/gsgfet-stroke-csd-2026]] · [[posts/clasping-folds-graphene-films-2026]] · [[posts/quantum-orbital-flexoelectricity-graphene-2026]] · [[posts/matbg-strain-elastoresistance-2026]] · [[posts/integer-doping-graphene-2026]] · [[posts/rhombohedral-surface-states-sic-transfer-2026]] · [[posts/2026-12-26-rhombohedral-surface-states]] · [[weekly/2026-W38]]
 
 ## Timeline
 
